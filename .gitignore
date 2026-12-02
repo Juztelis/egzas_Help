@@ -1,0 +1,32 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+<<<<<<< HEAD
+server/config.env
+=======
+server/.env
+>>>>>>> 3a5aedf68d97380c3e01b411d37d5a1f5c225f16
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+.env
+.env.*
+!.env.example
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
